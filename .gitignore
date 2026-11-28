@@ -1,0 +1,38 @@
+# Gradle and Android build output
+/.gradle/
+/build/
+/app/build/
+/.kotlin/
+/.cxx/
+/app/.cxx/
+/app/.externalNativeBuild/
+
+# Local Android SDK and IDE settings
+/local.properties
+/.idea/workspace.xml
+/.idea/shelf/
+/.idea/caches/
+/.idea/deviceManager.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/deploymentTargetDropDown.xml
+/.idea/tasks.xml
+/.idea/assetWizardSettings.xml
+/.idea/httpRequests/
+*.iml
+
+# Keep Firebase client configuration local until the team agrees on it
+/app/**/google-services.json
+
+# Signing keys and credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+key.properties
+signing.properties
+secrets.properties
+.env
+.env.*
+service-account*.json
+*-firebase-adminsdk-*.json

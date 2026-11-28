@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">JobMap</string>
+
+    <!-- Tiêu đề màn Đơn ứng tuyển -->
+    <string name="app_application_title">Đơn Ứng Tuyển</string>
+
+    <!-- Gợi ý ô tìm kiếm -->
+    <string name="app_application_search_hint">Tìm theo vị trí, công ty...</string>
+
+    <!-- Biểu tượng bộ lọc tạm thời -->
+    <string name="app_application_filter_icon">☷</string>
+    <!-- Chưa hiển thị số khi nhóm chưa chốt định nghĩa chỉ số. -->
+    <string name="application_stat_unavailable">—</string>
+
+    <!-- Kênh và nội dung dự phòng cho thông báo đẩy. -->
+    <string name="jobmap_fcm_channel_id" translatable="false">jobmap_updates</string>
+    <string name="jobmap_fcm_channel_name">Cập nhật JobMap</string>
+    <string name="jobmap_fcm_fallback_body">Bạn có thông báo mới.</string>
+</resources>
